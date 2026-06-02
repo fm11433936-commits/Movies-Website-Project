@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Browse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="navbar">
+            <h2>Browse by Genre</h2>
+            <button onclick="toggleTheme()">Switch Mode</button>
+        </div>
+
+
+<div class="genre-container">
+    <div class="genre-card" onclick="selectGenre('Action')">Action</div>
+    <div class="genre-card" onclick="selectGenre('Comedy')">Comedy</div>
+    <div class="genre-card" onclick="selectGenre('Drama')">Drama</div>
+    <div class="genre-card" onclick="selectGenre('Sci-Fi')">Sci-Fi</div>
+    <div class="genre-card" onclick="selectGenre('Crime')">Crime</div>
+</div>
+
+<div id="genreResults"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

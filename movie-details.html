@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--navbar-->
+<div class="navbar">
+    <h3>Reviews</h3>
+    <button onclick="toggleTheme()">Switch Mode</button>
+</div>
+<div class="movie-details" id="movie-details"></div>
+
+<div class="review-box">
+    <textarea id="reviewText" placeholder="Write your review"></textarea>
+    
+    <select id="reviewRating">
+        <option value="5">⭐⭐⭐⭐⭐</option>
+        <option value="4">⭐⭐⭐⭐</option>
+        <option value="3">⭐⭐⭐</option>
+        <option value="2">⭐⭐</option>
+        <option value="1">⭐</option>
+    </select>
+
+    <button onclick="addReview()">Submit Review</button>
+</div>
+
+<div id="reviewsContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>

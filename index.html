@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elostora: Ratings, Reviews, and Where to Watch the Best Movies </title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Header-->
+
+<div class="navbar">
+
+        <div class="left-section">
+            <i class="material-icons logo">menu</i>
+            <img src="images/Logo.png" height="50px"> 
+        </div>
+        <div class="mid-section">
+            <form action="">
+                <input type="text" id="searchInput" placeholder="Search" onkeyup="searchMovie()">
+                <button><i class="material-icons">search</i></button>
+            </form>
+        </div>
+        <div class="right-section">
+            <a href="login.html" class="div-sign">Login</a>
+            <a href="watchlist.html"><i class="material-icons">bookmark</i><span>Watchlist</span></a>
+            
+            <button onclick="toggleTheme()">Switch Mode</button>
+        </div>
+</div>
+
+    <!--content area-->
+
+    <div class="content-area">
+        <aside>
+            <nav>
+                <a href="index.html" class="nav-link active">
+                    <i class="material-icons">home</i>
+                    <span id="active-span">Home</span>
+                </a>
+                <a href="subscription.html" class="nav-link active">
+                    <i class="material-icons">subscriptions</i>
+                    <span id="active-span">Subscription</span>
+                </a>
+                <a href="movies.html" class="nav-link active">
+                    <i class="material-icons">movies</i>
+                    <span id="active-span">Movies</span>
+                </a>
+                <a href="watchlist.html" class="nav-link active">
+                    <i class="material-icons">list</i>
+                    <span id="active-span">Watchlist</span>
+                </a>
+                <a href="gener.html" class="nav-link active">
+                    <i class="material-icons">search</i>
+                    <span id="active-span">Browse by Genre</span>
+                </a>
+                <a href="compare.html" class="nav-link active">
+                    <i class="material-icons">compare</i>
+                    <span id="active-span">Compare</span>
+                </a>
+                <a href="news.html" class="nav-link active">
+                    <i class="material-icons">more</i>
+                    <span id="active-span">TV News</span>
+                </a>
+                <a href="contact.html" class="nav-link active">
+                    <i class="material-icons">circle</i>
+                    <span id="active-span">About</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!--images-->
+        <main class="home-content">
+            <h2>Popular Movies</h2>
+            <div id="moviesList"></div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
